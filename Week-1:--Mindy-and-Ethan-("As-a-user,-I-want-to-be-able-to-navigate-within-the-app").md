@@ -15,3 +15,7 @@ run yarn add 'react-router-dom'
 ## Potentially Useful Resources: 
 * https://reacttraining.com/react-router/web/api/Route
 
+# Notes after first teammate meeting (11/11/19):
+* We created a branch, added react-router-dom, and pushed our branch to the remote repo
+* We decided that we probably need around 3 different views (an add item screen that originally serves as a home screen, a list screen that becomes the home screen once items have been added, and an individual page for each item)
+* We agreed to both study up on how to use react-router-dom to navigate between views, and discuss on Slack/talk again on Thursday
