@@ -20,3 +20,7 @@ Different views: home, list, add item
 * We created a branch, added react-router-dom, and pushed our branch to the remote repo
 * We decided that we probably need around 3 different views (an add item screen that originally serves as a home screen, a list screen that becomes the home screen once items have been added, and an individual page for each item)
 * We agreed to both study up on how to use react-router-dom to navigate between views, and discuss on Slack/talk again on Thursday
+
+## Resources we find:
+* [I think this blog post will really help](https://www.taniarascia.com/using-react-router-spa/)
+
