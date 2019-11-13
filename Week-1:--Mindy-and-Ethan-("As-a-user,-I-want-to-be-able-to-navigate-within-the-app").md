@@ -6,12 +6,20 @@
 
 ## Notes
 ### react-router-dom has been added as a project dependency
-run yarn add 'react-router-dom'
+run `yarn add 'react-router-dom'`
 
 ### Click a link within the app to show a different view in the app
 Different views: home, list, add item
 
 ### When a link is clicked, the browser URL updates to represent the current view
+
+## Testing
+`yarn test` to run tests - currently passing the one test in the file
+run `yarn add cypress` to add it as a project dependency
+
+## Accessibility
+Run it through the accessibility extension Andrew mentioned? 
+https://accessibilityinsights.io/en/
 
 ## Potentially Useful Resources: 
 * https://reacttraining.com/react-router/web/api/Route
