@@ -5,6 +5,7 @@
 * When a link is clicked, the browser URL updates to represent the current view
 
 ## Notes
+
 ### react-router-dom has been added as a project dependency
 run `yarn add 'react-router-dom'`
 
@@ -13,19 +14,25 @@ Different views: home, list, add item
 
 ### When a link is clicked, the browser URL updates to represent the current view
 
+
 ## Testing
 `yarn test` to run tests - currently passing the one test in the file
+
 run `yarn add cypress` to add it as a project dependency
+
 
 ## Accessibility
 Run it through the accessibility extension Andrew mentioned? 
+
 https://accessibilityinsights.io/en/
+
 
 ## Potentially Useful Resources: 
 * https://reacttraining.com/react-router/web/api/Route
 * https://reacttraining.com/react-router/web/guides/quick-start/1st-example-basic-routing
 * [Even better, I think this is basically what we need to do, in a 5 minute video](https://tylermcginnis.com/react-router-url-parameters/)
 * [I think this blog post will really help](https://www.taniarascia.com/using-react-router-spa/)
+
 
 # Notes after first teammate meeting (11/11/19):
 * We created a branch, added react-router-dom, and pushed our branch to the remote repo
