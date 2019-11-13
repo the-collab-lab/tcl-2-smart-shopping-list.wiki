@@ -22,7 +22,9 @@
 
 
 ## Testing
-`yarn test` to run tests - currently passing the one test in the file
+Waiting on clarification from folk...
+`yarn test` to run tests - currently passing the one test in the file -> might be the wrong file, though? 
+
 
 run `yarn add cypress --dev` to add it as a project dependency
 run `yarn run cypress open`
