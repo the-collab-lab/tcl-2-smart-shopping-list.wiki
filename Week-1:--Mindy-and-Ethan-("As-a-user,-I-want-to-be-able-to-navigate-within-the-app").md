@@ -26,6 +26,7 @@
 
 run `yarn add cypress --dev` to add it as a project dependency
 run `yarn run cypress open`
+
 https://docs.cypress.io/guides/getting-started/writing-your-first-test.html#Add-a-test-file
 
 
