@@ -22,5 +22,6 @@ Different views: home, list, add item
 * We agreed to both study up on how to use react-router-dom to navigate between views, and discuss on Slack/talk again on Thursday
 
 ## Resources we find:
+* [Even better, I think this is basically what we need to do, in a 5 minute video](https://tylermcginnis.com/react-router-url-parameters/)
 * [I think this blog post will really help](https://www.taniarascia.com/using-react-router-spa/)
 
