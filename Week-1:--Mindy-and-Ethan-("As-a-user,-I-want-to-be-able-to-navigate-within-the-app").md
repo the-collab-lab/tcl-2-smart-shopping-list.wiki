@@ -8,13 +8,17 @@
 
 **react-router-dom has been added as a project dependency**
 
-run `yarn add 'react-router-dom'`
+* run `yarn add 'react-router-dom'`
 
 **Click a link within the app to show a different view in the app**
-
-Different views: home, list, add item
+* Different views: 
+  - home
+  - list 
+  - add item
 
 **When a link is clicked, the browser URL updates to represent the current view**
+
+
 
 
 ## Testing
