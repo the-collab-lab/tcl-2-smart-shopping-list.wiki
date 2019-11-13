@@ -24,7 +24,9 @@
 ## Testing
 `yarn test` to run tests - currently passing the one test in the file
 
-run `yarn add cypress` to add it as a project dependency
+run `yarn add cypress --dev` to add it as a project dependency
+run `yarn run cypress open`
+https://docs.cypress.io/guides/getting-started/writing-your-first-test.html#Add-a-test-file
 
 
 ## Accessibility
