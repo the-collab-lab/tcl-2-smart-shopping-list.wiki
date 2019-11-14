@@ -28,7 +28,8 @@ What do we want to test? Thoughts -
 3. When we click on a link, the url changes (cy.url().should('include', 'url info here')
 
 run `yarn add cypress --dev` to add it as a project dependency
-run `yarn run cypress open`
+
+run `yarn run cypress open` to open the framework
 
 https://docs.cypress.io/guides/getting-started/writing-your-first-test.html#Add-a-test-file
 
