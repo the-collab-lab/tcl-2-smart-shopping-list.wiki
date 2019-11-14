@@ -22,9 +22,10 @@
 
 
 ## Testing
-Waiting on clarification from folk...
-`yarn test` to run tests - currently passing the one test in the file -> might be the wrong file, though? 
-
+What do we want to test? Thoughts - 
+1. Home page opens (`cy.visit`)
+2. When we click on a link, it changes the view (`cy.contains`)
+3. When we click on a link, the url changes (cy.url().should('include', 'url info here')
 
 run `yarn add cypress --dev` to add it as a project dependency
 run `yarn run cypress open`
@@ -43,6 +44,7 @@ https://accessibilityinsights.io/en/
 * https://reacttraining.com/react-router/web/guides/quick-start/1st-example-basic-routing
 * [Even better, I think this is basically what we need to do, in a 5 minute video](https://tylermcginnis.com/react-router-url-parameters/)
 * [I think this blog post will really help](https://www.taniarascia.com/using-react-router-spa/)
+* https://docs.cypress.io/guides/getting-started/writing-your-first-test.html#Step-4-Make-an-assertion
 
 
 # Notes after first teammate meeting (11/11/19):
