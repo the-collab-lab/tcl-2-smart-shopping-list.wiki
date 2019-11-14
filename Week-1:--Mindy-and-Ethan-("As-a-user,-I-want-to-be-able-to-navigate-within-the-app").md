@@ -25,7 +25,7 @@
 What do we want to test? Thoughts - 
 1. Home page opens (`cy.visit`)
 2. When we click on a link, it changes the view (`cy.contains`)
-3. When we click on a link, the url changes (cy.url().should('include', 'url info here')
+3. When we click on a link, the url changes (`cy.url().should('include', 'url info here')`)
 
 run `yarn add cypress --dev` to add it as a project dependency
 
