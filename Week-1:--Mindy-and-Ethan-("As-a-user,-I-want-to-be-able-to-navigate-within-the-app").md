@@ -53,3 +53,14 @@ https://accessibilityinsights.io/en/
 * We decided that we probably need around 3 different views (an add item screen that originally serves as a home screen, a list screen that becomes the home screen once items have been added, and an individual page for each item)
 * We agreed to both study up on how to use react-router-dom to navigate between views, and discuss on Slack/talk again on Thursday
 
+# Notes after second teammate meeting (11/14/19):
+* We took the approach of writing tests, expecting them to fail, and then adding the element we wanted to pass the test. For instance, we wrote a test to verify that the "list" page worked, and when the test failed we created the list page, and ran the test successfully. (Mindy, what was the name that process called again?)
+* We created four tests, in a section of the _app_spec.js_ file reserved for the first week. 
+* We used `BrowserRouter` and `Route`s and `Link`s and `Switch`es to create links to navigate to a home page, a list page, and a page to add new items.
+* We used the Chrome extension _Accessibility Insights_, and passed the WCAG tests, too.
+* We took turns coding, pushing the code back and forth, and once we were both pleased we opened a PR.
+
+# Questions and Takeaways after our code collaboration:
+* Can we delete the _App.test.js_ file in the _src_ folder?
+* We put the first week's tests in one section. Will that prove to be a good way of organizing all 8 weeks of tests?
+* Run `yarn install` every time the other person installed any new dependencies, because you won't have in your project as they are listed in the .git-ignore file. (I think).
