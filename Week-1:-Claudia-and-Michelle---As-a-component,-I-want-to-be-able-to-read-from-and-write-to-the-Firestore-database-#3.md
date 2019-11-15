@@ -20,5 +20,6 @@ Now breaking up and working on two components, michelle will get/fetch data from
 Link from stacie is super helpful -- https://medium.com/@stacietaylorcima/use-react-hooks-to-send-data-from-react-app-to-firestore-843468577c98
 i need to brush up (aka learn) more about hooks -- https://reactjs.org/docs/hooks-overview.html
 also just getting a better grasp on firestore - https://firebase.google.com/docs/firestore/quickstart?authuser=0
+
 sincerely, 
 michelle
