@@ -15,10 +15,10 @@ https://react-firebase-js.com/docs/react-firestore-database/getting-started
 We had a hard time finding documentation/tutorials that use react-firestore dependency, but were able to communicate with firestore db without it.
 
 ## Notes after second team meeting, part B (11.15.19):
-Able to get react-firestore working (michelle basically forgot how react works so major user error on my part). (Still want to better understand all the parameters for each component in the pkg as well.)
-Now breaking up and working on two components, michelle will get/fetch data from DB and claudia will work on component to add data to DB. 
-Link from stacie is super helpful -- https://medium.com/@stacietaylorcima/use-react-hooks-to-send-data-from-react-app-to-firestore-843468577c98
-i need to brush up (aka learn) more about hooks -- https://reactjs.org/docs/hooks-overview.html
+* Able to get react-firestore working (michelle basically forgot how react works so major user error on my part). (Still want to better understand all the parameters for each component in the pkg as well.)
+* Now breaking up and working on two components, michelle will get/fetch data from DB and claudia will work on component to add data to DB. 
+* Link from stacie is super helpful -- https://medium.com/@stacietaylorcima/use-react-hooks-to-send-data-from-react-app-to-firestore-843468577c98
+* i need to brush up (aka learn) more about hooks -- https://reactjs.org/docs/hooks-overview.html
 also just getting a better grasp on firestore - https://firebase.google.com/docs/firestore/quickstart?authuser=0
 
 sincerely, 
