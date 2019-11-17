@@ -27,4 +27,5 @@ michelle
 ## Weekend notes (11.16.19):
 Resources: https://medium.com/@stacietaylorcima/use-react-hooks-to-send-data-from-react-app-to-firestore-843468577c98
 Officially reading from and writing to firestore db using react-firestore.
-Next, we will learn about testing. 
+We attempted to test our Firestore DB connection using cypress & cypress-firebase but after much reading we came to the conclusion that we need to create a User UID on Firestore, which would require us to set up a sign-in method for authentication. 
+We decided to create simpler Cypress tests that don't require us to change the database setup. The cypress docs were very clear and easy to use: https://www.cypress.io/
