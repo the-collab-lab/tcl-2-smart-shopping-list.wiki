@@ -64,3 +64,6 @@ https://accessibilityinsights.io/en/
 * Can we delete the _App.test.js_ file in the _src_ folder? Also `logo.svg`?
 * We put the first week's tests in one section. Will that prove to be a good way of organizing all 8 weeks of tests?
 * Run `yarn install` every time the other person installed any new dependencies, because you won't have in your project as they are listed in the ._gitignore_ file. (I think).
+
+# Changes After Review:
+* Moved components into their own files, even the small function components.
