@@ -13,4 +13,4 @@
 * We agreed to research and practice for a couple of days, and code together on Wednesday!
 
 ## Useful Resources:
-* (General overview of using local storage)[https://www.youtube.com/watch?v=T9GWHFDcELQ]
+* [General overview of using local storage](https://www.youtube.com/watch?v=T9GWHFDcELQ)
