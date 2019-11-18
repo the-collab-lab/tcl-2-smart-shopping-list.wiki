@@ -5,6 +5,7 @@
 > 1. Generate a new, unique token
 > 2. Save the token to localStorage
 > 3. Show the user the list view
+
 > The following script can be used to generate a suitable token: https://gist.github.com/segdeha/21a42618ce5a54916c5b58d36ec2992e
 
 ## Initial Notes:
