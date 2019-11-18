@@ -24,4 +24,4 @@
 
 
 
-_(rough sketch of game-plan: 1. add andrew's script to our project, import it into our home page component. 2. have a button the user can click that will run getToken() 3. save the resulting token, ie localStorage.set('token', {token}) 4. that token is more specifically associated with a _list_ than with a particular user 5. only show a certain list if the user already has that token saved in their local storage? 6. revise this plan lol )_
+_(rough sketch of game-plan: 1. add andrew's script to our project, import it into our home page component. 2. have a button the user can click that will run getToken() 3. save the resulting token, ie localStorage.set('token', {token}) 4. that token is more specifically associated with a **_list_** than with a particular user 5. only show a certain list if the user already has that token saved in their local storage? 6. revise this plan lol )_
