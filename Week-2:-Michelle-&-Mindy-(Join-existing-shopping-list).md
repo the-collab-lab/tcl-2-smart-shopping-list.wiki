@@ -14,6 +14,7 @@ Entering the token and hitting submit saves the token to localStorage, effective
 * Will need a "Join" page. 
 * A field to enter token on join page
 * Will need an error page with links
+* Will need to edit path in fetchItems and addItem
 
 ## Testing
 
