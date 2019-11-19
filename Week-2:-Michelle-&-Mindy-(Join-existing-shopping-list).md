@@ -6,8 +6,8 @@
 * Show the user the existing list
 
 ## AC
-On the onboarding screen, the user can tap to reveal a field where they can enter an existing token
-Entering the token and hitting submit saves the token to localStorage, effectively giving them joint control of the list
+On the onboarding screen, the user can tap to reveal a field where they can enter an existing token.
+Entering the token and hitting submit saves the token to localStorage, effectively giving them joint control of the list.
 
 ## Notes
 * In the iNeedToBuy.xyz example app - there's a "join existing list" link on the original home page
@@ -18,3 +18,6 @@ Entering the token and hitting submit saves the token to localStorage, effective
 ## Testing
 
 ## Accessibility
+
+## Notes from 11/18/19: 
+Potentially use a collection within a collection on firebase => path to the collection for a particular token. We're going to study up on localStorage (how to save to & retrieve from). Study up on testing particular pieces of this. 
