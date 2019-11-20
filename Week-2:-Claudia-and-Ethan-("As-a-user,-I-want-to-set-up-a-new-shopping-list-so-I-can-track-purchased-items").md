@@ -18,8 +18,8 @@
 * [Adding data to Cloud Firestore](https://firebase.google.com/docs/firestore/manage-data/add-data)
 
 ## Learning React:
-* [React Hooks] (https://reactjs.org/docs/hooks-intro.html)
-* [Conditional Rendering] (https://reactjs.org/docs/conditional-rendering.html)
+* [React Hooks](https://reactjs.org/docs/hooks-intro.html)
+* [Conditional Rendering](https://reactjs.org/docs/conditional-rendering.html)
 
 
 ***
