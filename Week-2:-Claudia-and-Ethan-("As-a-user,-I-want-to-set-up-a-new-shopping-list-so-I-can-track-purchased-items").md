@@ -15,7 +15,7 @@
 ## Useful Resources:
 * [General overview of using local storage](https://www.youtube.com/watch?v=T9GWHFDcELQ)
 * [Promising Medium Article](https://medium.com/better-programming/building-basic-react-authentication-e20a574d5e71)
-
+* [React docs that may be useful for this task] https://reactjs.org/docs/hooks-intro.html, https://reactjs.org/docs/conditional-rendering.html
 
 
 ***
