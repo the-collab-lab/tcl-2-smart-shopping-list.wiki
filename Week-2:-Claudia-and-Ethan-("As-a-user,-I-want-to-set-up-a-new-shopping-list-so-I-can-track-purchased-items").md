@@ -15,7 +15,7 @@
 ## Useful Resources:
 * [General overview of using local storage](https://www.youtube.com/watch?v=T9GWHFDcELQ)
 * [Promising Medium Article](https://medium.com/better-programming/building-basic-react-authentication-e20a574d5e71)
-* [Adding data to Cloud Firestore] (https://firebase.google.com/docs/firestore/manage-data/add-data)
+* [Adding data to Cloud Firestore](https://firebase.google.com/docs/firestore/manage-data/add-data)
 
 ## Learning React:
 * [React Hooks] (https://reactjs.org/docs/hooks-intro.html)
