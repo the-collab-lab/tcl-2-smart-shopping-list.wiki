@@ -17,8 +17,12 @@ Entering the token and hitting submit saves the token to localStorage, effective
 * Will need to edit path in fetchItems and addItem
 
 ## Testing
+* The 'happy path'
 
 ## Accessibility
 
 ## Notes from 11/18/19: 
 Potentially use a collection within a collection on firebase => path to the collection for a particular token. We're going to study up on localStorage (how to save to & retrieve from). Study up on testing particular pieces of this. 
+
+## Resources
+[Testing examples with Cypress](https://github.com/cypress-io/cypress-example-kitchensink/blob/master/cypress/integration/examples/local_storage.spec.js)
