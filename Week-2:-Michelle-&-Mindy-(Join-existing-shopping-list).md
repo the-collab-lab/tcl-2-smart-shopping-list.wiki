@@ -42,3 +42,7 @@ Everything was working correctly in that a valid token added it to `localStorage
 [Testing an Alert](https://stackoverflow.com/questions/51795306/how-can-we-test-the-alert-and-text-inside-is-displaying-using-cypress-io-js-auto/51795403#51795403)
 
 [Redirecting in React](https://medium.com/@anneeb/redirecting-in-react-4de5e517354a)
+
+[Getting data from a Firebase doc](https://firebase.google.com/docs/firestore/query-data/get-data)
+
+[Storing Firebase Instance in a Variable](https://sebhastian.com/react-firestore)
