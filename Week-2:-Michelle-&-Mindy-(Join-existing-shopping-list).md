@@ -1,7 +1,7 @@
 # Joining a List
 * User enters an existing token
-* Show an error if the token does not exist
-* Allow them to try again or start a new list
+  * Show an error if the token does not exist
+  * Allow them to try again or start a new list
 * Save the token to localStorage
 * Show the user the existing list
 
