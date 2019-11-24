@@ -10,4 +10,4 @@ At the start of each week, create a page for your pair where you can document yo
 ## Week 2
 
 * [Week 2: Claudia and Ethan (Set up a new shopping list)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-2:-Claudia-and-Ethan-(%22As-a-user,-I-want-to-set-up-a-new-shopping-list-so-I-can-track-purchased-items%22))
-* [Week 2: Week 2: Michelle & Mindy (Join existing shopping list)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-2:-Michelle-&-Mindy-(Join-existing-shopping-list)
+* [Week 2: Michelle & Mindy (Join existing shopping list)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-2:-Michelle-&-Mindy-(Join-existing-shopping-list))
