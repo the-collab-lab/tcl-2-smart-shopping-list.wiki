@@ -12,5 +12,5 @@ When the user submits the form, the item is saved to the database, associated wi
 
 ## 11/25 
 BuyFrequencyButton component was created to be returned by the AddItem component. This new component contains the three buttons which will allow user to answer how soon they plan on buying item again. 
-Some styles were added, including changing the color scheme using this [color palette](https://colorhunt.co/palette/14114).
+Some styles were added, including changing the color scheme using this [color palette](https://colorhunt.co/palette/14114). Feel free to object.
 The next step will be to add the user response to the database.
