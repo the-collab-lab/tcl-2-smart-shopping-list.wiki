@@ -30,7 +30,7 @@
 ## Combined teams week-wrap up meeting on 11-25-19:
 * Both teams agreed to meet on Zoom again to work together on solving a few final challenges and working through merge conflicts.
 * We wanted to pick the best way to use the Home view, and the best way to go about using our Router component, and to make sure all our tests were updated to pass in our new app structure.
-* More to come...(length of meeting, things we talked about, remaining questions...)
+* We worked on merge conflicts, consolidated tests, changed our logic regarding checking state vs checking local storage, and figured out the Home view. It took a little less than 2 hours. We also discussed where to start on Week 3!
 
 ## Useful Resources:
 * [General overview of using local storage](https://www.youtube.com/watch?v=T9GWHFDcELQ)
@@ -47,5 +47,6 @@
 ***
 
 
+Random leftovers: 
 
 _(rough sketch of game-plan: 1. add andrew's script to our project, import it into our home page component. 2. have a button the user can click that will run getToken() 3. save the resulting token, ie localStorage.set('token', {token}) 4. that token is more specifically associated with a **_list_** than with a particular user 5. only show a certain list if the user already has that token saved in their local storage? 6. revise this plan lol )_
