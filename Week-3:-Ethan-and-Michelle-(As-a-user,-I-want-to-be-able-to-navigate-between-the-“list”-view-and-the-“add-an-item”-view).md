@@ -5,3 +5,6 @@
 >* When in the “add an item” view, a back arrow appears in the header that takes the user back to the “list” view`
 
 ## Initial Notes:
+* Started on 11-25-19, with a Zoom call with both teams agreeing what stories to work on
+* Our plan going in is to create a Nav component that can be placed in the FetchItems component, and to remove the List and Add buttons that are currently part of our Router component
+* We are going to start by both working on our idea of what it should look like, and comparing notes later in the week
