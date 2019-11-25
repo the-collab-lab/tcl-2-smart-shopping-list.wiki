@@ -22,10 +22,10 @@
 
 ## A few notes from the weekly Zoom call with the mentors on 11-24-19:
 * We spent most of our time on a [retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective) for weeks 1 and 2. This gave us a chance to voice what we were appreciative for, what we thought had went well, and what things could go better the next time around.
-* Among other things, we agreed that we could improve on...
-* Improve on making tests which focus on aspects that aren’t likely to change, more general tests, and try to consider if we are writing tests that will just get thrown in the future as the app grows
-* Improve on keeping our communication clear by organizing Slack threads, using a lot of links and headers, only talking about each issue in one place, and remembering that it is easy to miss someone's opinion or solution among all the Slack threads going on at any given time
-* And to make time in our process, after meeting our AC, doing tests, checking accessibility, and considering how the branches will merge, to work with our teammates deciding how we will present in our demo and how to make it smooth and succinct
+* Among other things, we agreed that we could...
+* ...Improve on making tests which focus on aspects that aren’t likely to change, more general tests, and try to consider if we are writing tests that will just get thrown in the future as the app grows...
+* ...Improve on keeping our communication clear by organizing Slack threads, using a lot of links and headers, only talking about each issue in one place, and remembering that it is easy to miss someone's opinion or solution among all the Slack threads going on at any given time...
+* ...And to make time in our process, after meeting our AC, doing tests, checking accessibility, and considering how the branches will merge, to work with our teammates deciding how we will present in our demo and how to make it smooth and succinct.
 
 ## Combined teams week-wrap up meeting on 11-25-19:
 * Both teams agreed to meet on Zoom again to work together on solving a few final challenges and working through merge conflicts.
