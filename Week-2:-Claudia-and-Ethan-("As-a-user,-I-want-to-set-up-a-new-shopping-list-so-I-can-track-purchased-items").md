@@ -20,6 +20,18 @@
 *App component: conditional rendering implement that checks whether there is an existing token in local storage
 *Other tweaks made so that the app structure resembles the live app.
 
+## A few notes from the weekly Zoom call with the mentors on 11-24-19:
+* We spent most of our time on a [retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective) for weeks 1 and 2. This gave us a chance to voice what we were appreciative for, what we thought had went well, and what things could go better the next time around.
+* Among other things, we agreed that we could improve on...
+    _*Making tests which focus on aspects that aren’t likely to change, more general tests, and try to consider if we are writing tests that will just get thrown in the future as the app grows_
+    _*Keeping our communication clear by organizing Slack threads, using a lot of links and headers, only talking about each issue in one place, and remembering that it is easy to miss someone's opinion or solution among all the Slack threads going on at any given time_
+    _*After meeting our AC, doing tests, checking accessibility, and considering how the branches will merge, also spend some time with our teammates deciding how we will present in our demo and making it smooth and succinct_
+
+## Combined teams week-wrap up meeting on 11-25-19:
+* Both teams agreed to meet on Zoom again to work together on solving a few final challenges and working through merge conflicts.
+* We wanted to pick the best way to use the Home view, and the best way to go about using our Router component, and to make sure all our tests were updated to pass in our new app structure.
+* More to come...(length of meeting, things we talked about, remaining questions...)
+
 ## Useful Resources:
 * [General overview of using local storage](https://www.youtube.com/watch?v=T9GWHFDcELQ)
 * [Promising Medium Article](https://medium.com/better-programming/building-basic-react-authentication-e20a574d5e71)
