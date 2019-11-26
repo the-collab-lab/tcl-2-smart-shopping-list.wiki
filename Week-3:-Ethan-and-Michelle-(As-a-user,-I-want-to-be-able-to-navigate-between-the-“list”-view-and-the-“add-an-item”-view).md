@@ -13,3 +13,4 @@
 * Does it have to be a back arrow, or can it be the same Nav component that exists on other views? The example app has a footer navigation, not a back arrow.
 * Do the list and add view have to be at the bottom? Is there another way we'd like it to look?
 * Nice [list](https://unicode-table.com/en/sets/arrows-symbols/) of arrow symbols. U+2090 is back basic back arrow.
+* When we refresh the app after deleting the local storage, it shows a list, anyway. Why doesn't it go back to the generate token page? The example app does. Do we need to fix this?
