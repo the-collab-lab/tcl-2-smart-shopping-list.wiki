@@ -17,7 +17,7 @@ The next step will be to add the user response to the database.
 
 ## 11/27
 Converted buttons to radio buttons within the `AddItem` component, pulled out the styling into the CSS file, set up the user input connection to the database for frequency. 
-Last step is to add tests! What to test on...? 
+Last step is to add tests! What to test on...? Check for radio button html flag?
 
 ## Resources
 http://react.tips/radio-buttons-in-react-16/
