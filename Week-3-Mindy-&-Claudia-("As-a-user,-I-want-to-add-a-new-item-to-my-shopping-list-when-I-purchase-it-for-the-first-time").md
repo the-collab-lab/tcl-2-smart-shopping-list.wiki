@@ -7,8 +7,8 @@ A shopping list item consists of the following data points:
   * Not soon (more than 30 days)
 
 AC:
-User is presented with a form that allows them to enter/indicate the information listed above
-When the user submits the form, the item is saved to the database, associated with the user’s token
+* User is presented with a form that allows them to enter/indicate the information listed above
+* When the user submits the form, the item is saved to the database, associated with the user’s token
 
 ## 11/25 
 BuyFrequencyButton component was created to be returned by the AddItem component. This new component contains the three buttons which will allow user to answer how soon they plan on buying item again. 
