@@ -14,3 +14,6 @@ When the user submits the form, the item is saved to the database, associated wi
 BuyFrequencyButton component was created to be returned by the AddItem component. This new component contains the three buttons which will allow user to answer how soon they plan on buying item again. 
 Some styles were added, including changing the color scheme using this [color palette](https://colorhunt.co/palette/14114).
 The next step will be to add the user response to the database.
+
+## Resources
+http://react.tips/radio-buttons-in-react-16/
