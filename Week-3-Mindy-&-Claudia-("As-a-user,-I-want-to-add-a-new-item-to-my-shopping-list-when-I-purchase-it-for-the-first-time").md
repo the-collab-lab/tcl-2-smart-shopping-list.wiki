@@ -20,8 +20,9 @@ Converted buttons to radio buttons within the `AddItem` component, pulled out th
 Last step is to add tests! What to test on...? Check for radio button html flag?
 
 ## 11/29
-Set the initial state of the radio buttons to "pretty-soon", so one button will always be selected. Next up, tests!
+Set the initial state of the radio buttons to "pretty-soon", so one button will always be selected. Changed button cursor to pointer on hover. Wrote first test which checks radio button selection has the expected value. Need to think of more tests to write....
 
 ## Resources
 http://react.tips/radio-buttons-in-react-16/
+https://docs.cypress.io/guides/references/assertions.html#Value
 
