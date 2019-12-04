@@ -11,5 +11,5 @@ Next up will be to normalize punctuation on item and then test that as well. Aft
 12/4 
 Created a for loop that iterates through the item name and removes all special characters, then wrote a passing test. Also did some digging around the Firestore docs to figure out how to check for duplicate items. Still getting errors messages but we are getting close. 
 
-Main resources used so far:
+### Main resources used so far:
 [Firestore: get data once](https://firebase.google.com/docs/firestore/query-data/get-data)
