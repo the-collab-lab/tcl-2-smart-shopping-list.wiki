@@ -1,5 +1,5 @@
 # AC:
-_The list view, when there are no items to display, should show a prompt (e.g., a button) for the user to add their first item_
+> _The list view, when there are no items to display, should show a prompt (e.g., a button) for the user to add their first item_
 
 ## Initial Notes:
 * We agreed to code together on 12-4 via Zoom.
