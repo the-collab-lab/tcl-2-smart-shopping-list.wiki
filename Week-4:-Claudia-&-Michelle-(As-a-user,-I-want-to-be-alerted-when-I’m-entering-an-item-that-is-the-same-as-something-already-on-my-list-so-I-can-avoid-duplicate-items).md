@@ -11,8 +11,8 @@ Next up will be to normalize punctuation on item and then test that as well. Aft
 ### 12/4 
 * Created a for loop that iterates through the item name and removes all special characters, then wrote a passing test. 
 * Checking for duplicates: Modified addItem function -> (1)Set document ID to equal item name. (2)Created a reference path to document to minimize repetitive code. (3) Used .exists firestore method to check whether new item is in DB. (4) Set an alert if exists, & added item to DB if not.
+*Turned duplicate item alert into popup message. Wrote final test to make sure said message pops up when duplicate items are entered!!!
 
-###To do: write a test that checks whether duplicate item is added to the list.
 
 ### Main resources used so far:
 [Firestore: get data once](https://firebase.google.com/docs/firestore/query-data/get-data)
