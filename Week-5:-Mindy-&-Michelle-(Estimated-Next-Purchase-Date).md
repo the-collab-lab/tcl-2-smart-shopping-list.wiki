@@ -14,3 +14,5 @@ https://gist.github.com/segdeha/a45ef8d6d7f094f4038a2318a9d60051
   * Store next purchase date
 
 I think the app will need to update our `numberOfDays` with the result of this function.
+
+How is a purchase recorded? 
