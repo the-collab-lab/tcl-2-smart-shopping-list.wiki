@@ -6,3 +6,4 @@
 ## Initial Notes:
 * Buttons to mark purchased status seems simple. Will we interact with Firebase to store the property for each item, and if so, how?
 * Once we have that property tracked for each item, it seems like it will be easy to leave it checked for 24 hours. But what if the user wants to manually uncheck it?
+* What happens after the 24 hours? Does the item get deleted? Unchecked? Their numberOfDays countdown starts?
