@@ -15,7 +15,7 @@ At the start of each week, create a page for your pair where you can document yo
 ## Week 3
 
 * [Week 3: Mindy & Claudia (Add a new item to shopping list)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-3-Mindy-&-Claudia-(Add-a-new-item-to-shopping-list))
-* [Week 3: Ethan and Michelle (Navigate between the “list” view and the “add an item” view)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-3:-Ethan-and-Michelle-(As-a-user,-I-want-to-be-able-to-navigate-between-the-%E2%80%9Clist%E2%80%9D-view-and-the-%E2%80%9Cadd-an-item%E2%80%9D-view))
+* [Week 3: Ethan and Michelle (Navigate between the "list" & "add")](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-3:-Ethan-and-Michelle-(As-a-user,-I-want-to-be-able-to-navigate-between-the-%E2%80%9Clist%E2%80%9D-view-and-the-%E2%80%9Cadd-an-item%E2%80%9D-view))
 
 ## Week 4
 * [Week 4: Claudia & Michelle (Duplicate Item Check)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-4:-Claudia-&-Michelle-(As-a-user,-I-want-to-be-alerted-when-I%E2%80%99m-entering-an-item-that-is-the-same-as-something-already-on-my-list-so-I-can-avoid-duplicate-items))
