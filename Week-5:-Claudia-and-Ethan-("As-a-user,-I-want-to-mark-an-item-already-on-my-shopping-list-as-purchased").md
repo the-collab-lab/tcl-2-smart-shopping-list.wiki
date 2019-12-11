@@ -10,5 +10,8 @@
 * Created new branch, "ce-eb-mark-item-purchased", and left rough notes about a possible approach
 * Should we put our logic in the FetchItems.js component, or in a separate component? How long/confusing will it be if it is mixed in with the code we already have?
 
+## Clarified Goals for the Week:
+Create a way to allow user to mark item as purchased, and keep the item marked for 24 hours. After 24 hours item should become unmarked but should remain on the list.
+
 ## Resources:
 * I (Ethan) hadn't seen @param used in code before, so I found [this](https://jsdoc.app/tags-param.html#:~:targetText=The%20%40param%20tag%20provides%20the,the%20parameter%20you%20are%20documenting.&targetText=The%20parameter%20type%20can%20be,another%20symbol%20in%20your%20code.) to explain it in the docs.
