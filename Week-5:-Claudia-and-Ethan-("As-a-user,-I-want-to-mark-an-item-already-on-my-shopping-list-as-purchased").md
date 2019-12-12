@@ -24,3 +24,4 @@ Create a way to allow user to mark item as purchased, and keep the item marked f
 
 ## Resources:
 * I (Ethan) hadn't seen @param used in code before, so I found [this](https://jsdoc.app/tags-param.html#:~:targetText=The%20%40param%20tag%20provides%20the,the%20parameter%20you%20are%20documenting.&targetText=The%20parameter%20type%20can%20be,another%20symbol%20in%20your%20code.) to explain it in the docs.
+* [This](https://webcache.googleusercontent.com/search?q=cache:Pg4jWFhY8SwJ:https://firebase.google.com/docs/firestore/query-data/get-data+&cd=2&hl=en&ct=clnk&gl=us), from the Firebase docs, explains how to use `.doc` 
