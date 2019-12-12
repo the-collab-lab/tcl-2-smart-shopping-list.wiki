@@ -16,7 +16,7 @@ Create a way to allow user to mark item as purchased, and keep the item marked f
 ## 12/11 First Pair Programming Session
 * Decided on UI
 * Implemented other team's code to gain access to DB
-* Added useEffect hook to check whether it has been 24 hours since the purchased time stamp. I am very skeptical that this is a good idea since the function may run every
+* Added useEffect hook to check whether it has been 24 hours since the purchased time stamp. This may or may not be a good idea. 
 * Can't use state to denote whether an item is purchased because every time page is refreshed state resets to initial
 
 
