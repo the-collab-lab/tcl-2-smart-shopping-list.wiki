@@ -13,5 +13,12 @@
 ## Clarified Goals for the Week:
 Create a way to allow user to mark item as purchased, and keep the item marked for 24 hours. After 24 hours item should become unmarked but should remain on the list.
 
+## 12/11 First Pair Programming Session
+*Decided on UI
+*Implemented other team's code to gain access to DB
+*Added useEffect hook to check whether it has been 24 hours since the purchased time stamp. I am very skeptical that this is a good idea since the function may run every
+*Can't use state to denote whether an item is purchased because every time page is refreshed state resets to initial
+
+
 ## Resources:
 * I (Ethan) hadn't seen @param used in code before, so I found [this](https://jsdoc.app/tags-param.html#:~:targetText=The%20%40param%20tag%20provides%20the,the%20parameter%20you%20are%20documenting.&targetText=The%20parameter%20type%20can%20be,another%20symbol%20in%20your%20code.) to explain it in the docs.
