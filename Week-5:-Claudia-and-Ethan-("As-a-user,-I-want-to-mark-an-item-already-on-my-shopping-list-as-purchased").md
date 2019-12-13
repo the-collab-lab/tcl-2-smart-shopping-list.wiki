@@ -20,6 +20,7 @@ Create a way to allow user to mark item as purchased, and keep the item marked f
 * Can't use state to denote whether an item is purchased because every time page is refreshed state resets to initial
 * Also, possibly can't use state because each individual item would need a different state (I believe). So we need an alternative...
 * Question: what is the best way to iterate through our items? Do we have access to an array with each of them, so that we can individually toggle the style, instead of changing every item on the page?
+* Question: Is it acceptable to wait for a re-render to uncheck an item? I.E., if the user had a the app open without rendering again it wouldn't un-check until a "reload."
 
 
 ## Resources:
