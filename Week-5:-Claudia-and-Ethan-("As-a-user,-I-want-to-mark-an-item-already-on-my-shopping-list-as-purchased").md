@@ -22,6 +22,12 @@ Create a way to allow user to mark item as purchased, and keep the item marked f
 * Question: what is the best way to iterate through our items? Do we have access to an array with each of them, so that we can individually toggle the style, instead of changing every item on the page?
 * Question: Is it acceptable to wait for a re-render to uncheck an item? I.E., if the user had a the app open without rendering again it wouldn't un-check until a "reload."
 
+## 12/12
+* Faced down some firebase errors, tried to understand the other team's new changes...lots of challenges!
+* Claudia will push a version of the branch with elements from the other teams code so we don't redo work they've done. 
+* Ethan will pull that version and add two updated functions to try to write to the db.
+* We'll try to work with the coaches and the other team in the next couple of days to sort through which hooks to utilize!
+
 
 ## Resources:
 * I (Ethan) hadn't seen @param used in code before, so I found [this](https://jsdoc.app/tags-param.html#:~:targetText=The%20%40param%20tag%20provides%20the,the%20parameter%20you%20are%20documenting.&targetText=The%20parameter%20type%20can%20be,another%20symbol%20in%20your%20code.) to explain it in the docs.
