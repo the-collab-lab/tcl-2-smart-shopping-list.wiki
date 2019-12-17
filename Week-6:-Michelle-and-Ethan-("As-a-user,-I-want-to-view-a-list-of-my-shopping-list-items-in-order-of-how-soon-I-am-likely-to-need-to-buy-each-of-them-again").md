@@ -15,3 +15,4 @@ Possible item states are as follows:
 
 ## Initial Notes:
 * Created branch and wiki page. Agreed to start work independently and collaborate on a Zoom call on 12-18-19
+* Branch is named "mm-eb-ordered-list"
