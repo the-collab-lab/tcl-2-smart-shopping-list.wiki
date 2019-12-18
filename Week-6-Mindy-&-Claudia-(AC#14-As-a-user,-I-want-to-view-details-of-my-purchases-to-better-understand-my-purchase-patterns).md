@@ -14,4 +14,4 @@ Number of times the item has been purchased
 - Added dynamic routing to match with item ID
 
 ## Resources:
--[`useParams` Explanation](https://reacttraining.com/blog/react-router-v5-1/#useparams)
+-[`useParams()` Explanation](https://reacttraining.com/blog/react-router-v5-1/#useparams)
