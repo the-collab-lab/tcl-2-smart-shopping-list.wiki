@@ -13,5 +13,9 @@ Number of times the item has been purchased
 - Styled `Link` to look like a button.
 - Added dynamic routing to match with item ID
 
+## Next steps:
+- Hide 'view more' link unless hovered
+- Fill in details for item details page
+
 ## Resources:
 -[`useParams()` Explanation](https://reacttraining.com/blog/react-router-v5-1/#useparams)
