@@ -1,9 +1,18 @@
 As a user, I want to view details of my purchases to better understand my purchase patterns #14
 
-AC:
+## AC:
 From the shopping list, user can tap to enter a detailed view of the item
 Detail view includes the following information:
 Name of the item
 Last purchased date
 Estimated next purchase date
 Number of times the item has been purchased
+
+## 12/17/19: 
+- Added `Link` to `li` for each item. 
+- Styled `Link` to look like a button.
+- Added dynamic routing to match with item ID
+
+## Resources:
+-
+-[`useParams` Explanation](https://reacttraining.com/blog/react-router-v5-1/#useparams)
