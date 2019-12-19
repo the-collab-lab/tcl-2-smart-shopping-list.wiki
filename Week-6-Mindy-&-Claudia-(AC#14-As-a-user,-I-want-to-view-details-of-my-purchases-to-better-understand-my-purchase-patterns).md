@@ -19,3 +19,4 @@ Number of times the item has been purchased
 
 ## Resources:
 -[`useParams()` Explanation](https://reacttraining.com/blog/react-router-v5-1/#useparams)
+-[Show hidden on hover CSS](https://stackoverflow.com/questions/31549280/show-hidden-text-on-hover-css)
