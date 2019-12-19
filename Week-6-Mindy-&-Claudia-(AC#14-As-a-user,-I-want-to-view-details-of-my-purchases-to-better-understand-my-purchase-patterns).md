@@ -26,6 +26,10 @@ Number of times the item has been purchased
 - Play with styling to work with different size screens
 - Write some tests
 
+## 12/19/19:
+- Added back button to ItemDetails component
+- Adjusted CSS on list view to make it responsive
+
 Accessibility might be fine? 
 
 ## Resources:
