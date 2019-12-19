@@ -25,8 +25,9 @@ Number of times the item has been purchased
 ### Next steps:
 - Play with styling to work with different size screens
 - Write some tests
-- Check for accessibility
+
+Accessibility might be fine? 
 
 ## Resources:
--[`useParams()` Explanation](https://reacttraining.com/blog/react-router-v5-1/#useparams)
--[Show hidden on hover CSS](https://stackoverflow.com/questions/31549280/show-hidden-text-on-hover-css)
+- [`useParams()` Explanation](https://reacttraining.com/blog/react-router-v5-1/#useparams)
+- [Show hidden on hover CSS](https://stackoverflow.com/questions/31549280/show-hidden-text-on-hover-css)
