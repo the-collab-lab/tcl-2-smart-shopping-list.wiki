@@ -34,4 +34,4 @@ At the start of each week, create a page for your pair where you can document yo
 * [Week 7: Mindy and Ethan (Delete Items)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-7:-Mindy-and-Ethan-(%22As-a-user,-I-want-to-delete-items-from-my-shopping-list-in-cases-where-I-made-an-error-entering-the-item-or-where-I-know-I-will-no-longer-be-buying-the-item-in-the-future%22))
 
 ## Week 8
-* [Week 8: Everyone(Styling)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-8:-EVERYONE!-(Style,-style,-style))
+* [Week 8: Everyone (Styling)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-8:-EVERYONE!-(Style,-style,-style))
