@@ -24,3 +24,14 @@ At the start of each week, create a page for your pair where you can document yo
 ## Week 5
 * [Week 5: Claudia and Ethan (Mark Item as Purchased)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-5:-Claudia-and-Ethan-(%22As-a-user,-I-want-to-mark-an-item-already-on-my-shopping-list-as-purchased%22))
 * [Week 5: Mindy & Michelle (Estimated Next Purchase Date)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-5:-Mindy-&-Michelle-(Estimated-Next-Purchase-Date))
+
+## Week 6
+* [Week 6: Mindy & Claudia (List Details)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-6-Mindy-&-Claudia-(AC%2314-As-a-user,-I-want-to-view-details-of-my-purchases-to-better-understand-my-purchase-patterns))
+* [Week 6: Michelle and Ethan (Ordered List)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-6:-Michelle-and-Ethan-(%22As-a-user,-I-want-to-view-a-list-of-my-shopping-list-items-in-order-of-how-soon-I-am-likely-to-need-to-buy-each-of-them-again%22))
+
+## Week 7
+* [Week 7: Michelle & Claudia (Filter List)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-7-Michelle-&-Claudia-(As-a-user,-I-want-to-filter-my-shopping-list-to-make-it-easier-to-locate-an-item-in-the-list-%2315))
+* [Week 7: Mindy and Ethan (Delete Items)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-7:-Mindy-and-Ethan-(%22As-a-user,-I-want-to-delete-items-from-my-shopping-list-in-cases-where-I-made-an-error-entering-the-item-or-where-I-know-I-will-no-longer-be-buying-the-item-in-the-future%22))
+
+## Week 8
+* [Week 8: Everyone(Styling)](https://github.com/the-collab-lab/tcl-2-smart-shopping-list/wiki/Week-8:-EVERYONE!-(Style,-style,-style))
